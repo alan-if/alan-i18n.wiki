@@ -28,12 +28,12 @@ Sometimes multiple Spanish modules are associated to the same English module, wh
 
 We strive to keep track of such derivative changes in the comments at the beginning of each module, where the module's filename is followed by one or more modules name, indicating the English source they correspond to, and intermediate module names (in case it was renamed on either library at some stage).
 
-|            Spanish v0.1.3           |                 English v0.2.1                |
+|            Spanish v0.2.0           |                 English v0.2.1                |
 |-------------------------------------|-----------------------------------------------|
 | [`Library.i`][es Library.i]         | [`Library.i`][en Library.i]                   |
 | [`abrir.i`][es abrir.i]             | [`open.i`][en open.i]                         |
 | [`atacar.i`][es atacar.i]           | [`attack.i`][en attack.i]                     |
-| [`atributos.i`][es atributos.i]     | _none_                                        |
+| [`atributos.i`][es atributos.i]     | [`global.i`][en global.i]                     |
 | [`besar.i`][es besar.i]             | [`kiss.i`][en kiss.i]                         |
 | [`comer.i`][es comer.i]             | [`eat.i`][en eat.i]                           |
 | [`dar.i`][es dar.i]                 | [`give.i`][en give.i]                         |
@@ -60,19 +60,20 @@ We strive to keep track of such derivative changes in the comments at the beginn
 | [`persona.i`][es persona.i]         | [`people.i`][en people.i]                     |
 | [`poner.i`][es poner.i]             | [`put.i`][en put.i]                           |
 | [`saltar.i`][es saltar.i]           | [`jump.i`][en jump.i]                         |
+| [`temp.i`][es temp.i]               | [`temp.i`][en temp.i]                         |
 | [`tocar.i`][es tocar.i]             | [`touch.i`][en touch.i]                       |
 | [`tomar.i`][es tomar.i]             | [`take.i`][en take.i]                         |
 
 # Modules Correspondence: English to Spanish
 
-|                 English v0.2.1                |                        Spanish v0.1.3                       |
+|                 English v0.2.1                |                        Spanish v0.2.0                       |
 |-----------------------------------------------|-------------------------------------------------------------|
 | [`Library.i`][en Library.i]                   | [`Library.i`][es Library.i]                                 |
 | [`attack.i`][en attack.i]                     | [`atacar.i`][es atacar.i]                                   |
 | [`eat.i`][en eat.i]                           | [`comer.i`][es comer.i]                                     |
 | [`examine.i`][en examine.i]                   | [`examinar.i`][es examinar.i]                               |
 | [`give.i`][en give.i]                         | [`dar.i`][es dar.i]                                         |
-| [`global.i`][en global.i]                     | _none_                                                      |
+| [`global.i`][en global.i]                     | [`atributos.i`][es atributos.i]                             |
 | [`hero.i`][en hero.i]                         | [`heroe.i`][es heroe.i]                                     |
 | [`invent.i`][en invent.i]                     | [`inventario.i`][es inventario.i]                           |
 | [`jump.i`][en jump.i]                         | [`saltar.i`][es saltar.i]                                   |
@@ -95,7 +96,7 @@ We strive to keep track of such derivative changes in the comments at the beginn
 | [`smell.i`][en smell.i]                       | [`oler.i`][es oler.i]                                       |
 | [`take.i`][en take.i]                         | [`tomar.i`][es tomar.i]                                     |
 | [`talk.i`][en talk.i]                         | [`hablar.i`][es hablar.i]                                   |
-| [`temp.i`][en temp.i]                         | _none_                                                      |
+| [`temp.i`][en temp.i]                         | [`temp.i`][es temp.i]                                       |
 | [`throw.i`][en throw.i]                       | [`lanzar.i`][es lanzar.i]                                   |
 | [`touch.i`][en touch.i]                       | [`tocar.i`][es tocar.i]                                     |
 | [`turn.i`][en turn.i]                         | [`encender.i`][es encender.i]                               |
@@ -141,6 +142,7 @@ We strive to keep track of such derivative changes in the comments at the beginn
 [es persona.i]: https://github.com/alan-if/alan-i18n/blob/main/alan_es/Foundation/persona.i "View Spanish source file"
 [es poner.i]: https://github.com/alan-if/alan-i18n/blob/main/alan_es/Foundation/poner.i "View Spanish source file"
 [es saltar.i]: https://github.com/alan-if/alan-i18n/blob/main/alan_es/Foundation/saltar.i "View Spanish source file"
+[es temp.i]: https://github.com/alan-if/alan-i18n/blob/main/alan_es/Foundation/temp.i "View Spanish source file"
 [es tocar.i]: https://github.com/alan-if/alan-i18n/blob/main/alan_es/Foundation/tocar.i "View Spanish source file"
 [es tomar.i]: https://github.com/alan-if/alan-i18n/blob/main/alan_es/Foundation/tomar.i "View Spanish source file"
 
