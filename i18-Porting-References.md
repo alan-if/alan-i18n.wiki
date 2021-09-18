@@ -62,11 +62,13 @@ References from other IF authoring systems and libraries, which can be of great 
     - [InformATE][WikiCAAD » InformATE] — (_Inform Ahora Totalmente en Español_) Spanish library for [Inform] v6.30.
         + [Kit del Programador de InformATE][WikiCAAD » Kit del Programador de InformATE]
     - [INFSP][WikiCAAD » INFSP] — (_Inform in Spanish_) Spanish library for [Inform] v6.31 and [Inform7].
+        * [INFSP Downloads] — single files for both INFSP 6 and 7, FTP like folder.
         * [INFSP 6 Downloads]
         * [INFSP 7 Downloads]
 - [WikiCAAD » Superglús] — a Spanish programming language for text adventures, 2003:
     + [CAAD » Superglús] — official homepage.
 - [WikiCAAD » Creación de Aventuras] — _more IF system_ ... (there are too many to list them all).
+
 
 
 # Italian References
@@ -82,7 +84,16 @@ References from other IF authoring systems and libraries, which can be of great 
 
 Swedish library for Inform 6/11 (formerly _Tidsformer_) by [Fredrik Ramsberg] 2003–2008, plus extensions, documents, extra tools and examples.
 
+We've included a selection of the library sources in the Wiki, for references purposes:
 
+- [`SweAlpha.h`][SweAlpha.h] — Z-machine alphabet optimized for Swedish.
+- [`Swedish.h`][Swedish.h] — Inform language definition file.
+- [`SwedishG.h`][SwedishG.h] — grammar table entries for the standard verbs library.
+- [`SweRout.h`][SweRout.h] — routines replacements for `Parserm.h`.
+- [`SweLicense.txt`][SweLicense.txt] — renamed from `License.txt`
+
+> **WARNING** — All sources were converted from Latin-1 to UTF-8, for practical purposes, since these files are are only for studying purposes.
+> They can no longer be used with Inform, due to their new encoding.
 
 <!-----------------------------------------------------------------------------
                                REFERENCE LINKS
@@ -118,6 +129,7 @@ Swedish library for Inform 6/11 (formerly _Tidsformer_) by [Fredrik Ramsberg] 20
 [WikiCAAD » InformATE]: https://wiki.caad.es/InformATE
 [WikiCAAD » Kit del Programador de InformATE]: https://wiki.caad.es/Kit_del_Programador_de_InformATE
 [WikiCAAD » INFSP]: https://wiki.caad.es/INFSP
+[INFSP Downloads]: https://www.caad.es/informate/infsp/
 [INFSP 6 Downloads]: https://wiki.caad.es/Inform6_Downloads
 [INFSP 7 Downloads]: https://wiki.caad.es/Inform7_Downloads
 
@@ -140,6 +152,11 @@ Swedish library for Inform 6/11 (formerly _Tidsformer_) by [Fredrik Ramsberg] 20
 
 [Swedish Inform website]: http://www.microheaven.com/svenska/skriva.shtml
 
+[SweLicense.txt]: https://raw.githubusercontent.com/wiki/alan-if/alan-i18n/SweLicense.txt
+[SweAlpha.h]: https://raw.githubusercontent.com/wiki/alan-if/alan-i18n/SweAlpha.h "View Inform 6 source (in UTF-8)"
+[Swedish.h]: https://raw.githubusercontent.com/wiki/alan-if/alan-i18n/Swedish.h "View Inform 6 source (in UTF-8)"
+[SwedishG.h]: https://raw.githubusercontent.com/wiki/alan-if/alan-i18n/SwedishG.h "View Inform 6 source (in UTF-8)"
+[SweRout.h]: https://raw.githubusercontent.com/wiki/alan-if/alan-i18n/SweRout.h "View Inform 6 source (in UTF-8)"
 
 <!-- people ------------------------------------------------------------------>
 
