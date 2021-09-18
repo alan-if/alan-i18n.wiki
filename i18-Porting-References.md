@@ -14,6 +14,7 @@ Useful links for porters and code maintainers of the libraries to other locales.
         - [Inform 6](#inform-6)
 - [Spanish References](#spanish-references)
     - [Spanish Libraries](#spanish-libraries)
+        - [INFSP 6 Sources](#infsp-6-sources)
 - [Italian References](#italian-references)
 - [Swedish References](#swedish-references)
     - [Swedish Inform](#swedish-inform)
@@ -69,12 +70,26 @@ References from other IF authoring systems and libraries, which can be of great 
     + [CAAD » Superglús] — official homepage.
 - [WikiCAAD » Creación de Aventuras] — _more IF system_ ... (there are too many to list them all).
 
+### INFSP 6 Sources
 
+We've included the [INFSP 6][WikiCAAD » INFSP] library sources (R901.21) in the Wiki, as they can be a very useful reference for the development of our **Spanish Foundation Library**:
+
+- [`INFSPR.h`][INFSPR.h]
+- [`Spanish.h`][Spanish.h]
+- [`SpanishG.h`][SpanishG.h]
+
+> **WARNING** — All sources were converted from Latin-1 to UTF-8, for practical purposes, since these files are are only for studying purposes.
+> They can no longer be used with Inform, due to their new encoding.
+
+
+-------------------------------------------------------------------------------
 
 # Italian References
 
 - [English versus Italian] — by Max Bianchi "torredifuoco", 2007.
 
+
+-------------------------------------------------------------------------------
 
 # Swedish References
 
@@ -135,6 +150,12 @@ We've included a selection of the library sources in the Wiki, for references pu
 
 [WikiCAAD » Superglús]: https://wiki.caad.es/Supergl%C3%BAs
 [CAAD » Superglús]: http://www.caad.es/superglus/doku.php
+
+<!-- INFSP 6 sources -->
+
+[INFSPR.h]: https://raw.githubusercontent.com/wiki/alan-if/alan-i18n/INFSPR.h "View Inform 6 source (in UTF-8)"
+[Spanish.h]: https://raw.githubusercontent.com/wiki/alan-if/alan-i18n/Spanish.h "View Inform 6 source (in UTF-8)"
+[SpanishG.h]: https://raw.githubusercontent.com/wiki/alan-if/alan-i18n/SpanishG.h "View Inform 6 source (in UTF-8)"
 
 <!-- Italian References ------------------------------------------------------>
 
