@@ -98,3 +98,15 @@ indent_style = space
 indent_size = unset
 trim_trailing_whitespace = unset
 insert_final_newline = unset
+
+
+## Inform 6 Sources
+###################
+; Converted to UTF-8, since they're just for reference:
+[*.h]
+charset = utf-8
+end_of_line = unset
+indent_style = space
+indent_size = unset
+trim_trailing_whitespace = true
+insert_final_newline = true
