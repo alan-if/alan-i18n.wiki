@@ -355,12 +355,12 @@ VerboIrregular "poner" with imperativo 'pon' 'ponte' 'viste' 'vistete'
   'ponerse' 'vestirse' 'ponerte' 'vestirte' 'ponerme' 'vestirme' 'ponme' 'visteme';
 
 Verb 'pon' 'mete' 'echa' 'inserta' 'coloca'
-  * multiexcept 'en' container                              -> Insert
+  * multiexcept 'en' container                               -> Insert
   * multiexcept 'en' noun                                    -> PutOn
   * multiexcept 'dentro' 'de' noun                           -> Insert
   * multiexcept 'sobre' noun                                 -> PutOn
   * noun 'a//' topic                                         -> SetTo
-  * 'a//' creature 'en' container                           -> Insert
+  * 'a//' creature 'en' container                            -> Insert
   * 'a//' creature 'en' noun                                 -> PutOn
   * 'a//' creature 'dentro' 'de' noun                        -> Insert
   * 'a//' creature 'sobre' noun                              -> PutOn
@@ -378,54 +378,54 @@ Verb 'vacia'
     * noun 'sobre' noun                  -> EmptyT
     * noun 'encima' 'de' noun            -> EmptyT;
 Verb 'transfiere' 'cambia' 
-    * noun 'a//' noun                     -> Transfer;
+    * noun 'a//' noun                    -> Transfer;
 VerboIrregular "transferir"  with imperativo 'transfiere';
 Verb 'deja' 'suelta'
     * multiheld                          -> Drop
     * 'a//' creature            -> Drop
     * multiexcept 'en' container         -> Insert
-    * multiexcept 'en' noun             -> PutOn
+    * multiexcept 'en' noun              -> PutOn
     * multiexcept 'dentro' 'de' noun     -> Insert
     * multiexcept 'sobre' noun           -> PutOn
     * multiexcept 'encima' 'de' noun     -> PutOn;
 VerboIrregular "soltar" with imperativo 'suelta';
 Verb 'lanza' 'arroja'
-    * held 'a//' noun                      -> ThrowAt
+    * held 'a//' noun                    -> ThrowAt
     * held 'por' noun                    -> ThrowAt
-    * 'a//' creature 'por'/'contra' noun-> ThrowAt
+    * 'a//' creature 'por'/'contra' noun -> ThrowAt
     * held 'contra' noun                 -> ThrowAt;
 Verb 'tira'
     * 'de' noun                          -> Pull
     * multiheld                          -> Drop
     * multiexcept 'en' container         -> Insert
-    * multiexcept 'en' noun         -> PutOn
+    * multiexcept 'en' noun              -> PutOn
     * multiexcept 'dentro' 'de' noun     -> Insert
     * multiexcept 'sobre' noun           -> PutOn
     * multiexcept 'encima' 'de' noun     -> PutOn
-    * held 'a//' noun                      -> ThrowAt
+    * held 'a//' noun                    -> ThrowAt
     * held 'por' noun                    -> Insert
     * held 'contra' noun                 -> ThrowAt;
 Verb 'da' 'regala' 'dale' 'dase' 'ofrece' 'darse'
-    * held 'a//' creature        -> Give
-    * 'a//' creature held        -> Give reverse
-    * creature held            -> Give reverse 
-    * 'una' 'patada' 'a//' noun            -> Attack
-    * 'un' 'punetazo' 'a//' noun    -> Attack
-    * 'un' 'golpe' 'a//' noun              -> Attack;
+    * held 'a//' creature                -> Give
+    * 'a//' creature held                -> Give reverse
+    * creature held                      -> Give reverse
+    * 'una' 'patada' 'a//' noun          -> Attack
+    * 'un' 'punetazo' 'a//' noun         -> Attack
+    * 'un' 'golpe' 'a//' noun            -> Attack;
 VerboIrregular "darle" with imperativo 'dale' 'dase' 'darse';
 Verb 'muestra' 'ensena' 
     * creature held                     -> Show reverse
-    * 'a//' creature held        -> Show reverse
-    * held 'a//' creature        -> Show;
+    * 'a//' creature held               -> Show reverse
+    * held 'a//' creature               -> Show;
 VerboIrregular "mostrar" with imperativo 'muestra';
 [ ADirection; if (noun in compass) rtrue; rfalse; ];
 Verb 'anda' 'camina' 'corre' 'ir' 've' 'vete' 'vuelve'
     *                                   -> VagueGo
     * noun=ADirection                   -> Go
-    * 'a//' noun=ADirection           -> Go
+    * 'a//' noun=ADirection             -> Go
     * 'hacia' noun=ADirection           -> Go
     * noun                              -> Enter
-    * 'a//' noun                          -> Enter
+    * 'a//' noun                        -> Enter
     * 'hacia' noun                      -> Enter
     * 'por' noun                        -> Enter;
 VerboIrregular "ir" with imperativo 've' 'vete' 'ir';
@@ -434,58 +434,58 @@ VerboIrregular "volver" with imperativo 'vuelve';
 Verb 'pasa'
     * 'por' noun            -> Enter;
 Verb 'inventario' 'inv' 'i//' 
-    *                                     -> Inv
-    * 'breve'/'estrecho'                   -> InvTall
-    * 'largo'/'ancho'                      -> InvWide;
+    *                                    -> Inv
+    * 'breve'/'estrecho'                 -> InvTall
+    * 'largo'/'ancho'                    -> InvWide;
 VerboIrregular "mostrar inventario" with imperativo 'i//' 'inv' 'inventario';
 Verb 'look' 'mira' 'm//' 'ver' 'l//'
     *                                    -> Look
-    * 'a//' creature                    -> Examine
+    * 'a//' creature                     -> Examine
     * noun                               -> Examine
-    * 'a//'/'hacia' noun        -> Examine
+    * 'a//'/'hacia' noun                 -> Examine
     * 'en' noun                          -> Search
     * 'dentro' 'de' noun                 -> Search
     * 'sobre' noun                       -> Search
     * 'bajo' noun                        -> LookUnder
     * 'debajo' 'de' noun                 -> LookUnder
-    * 'a//' 'traves' 'de' noun        -> Search
+    * 'a//' 'traves' 'de' noun           -> Search
     * 'por' noun                         -> Search;
 VerboIrregular "mirar"  with imperativo 'l//' 'look' 'm//';
 Verb 'consulta'
-    * creature 'sobre' topic            -> Ask
-    * 'a//' creature 'sobre' topic    -> Ask
-    * 'sobre' topic 'a//' creature    -> Ask reverse
-    * noun 'sobre' topic                -> Consult
-    * noun 'acerca' 'de' topic            -> Consult
-    * topic 'en' noun            -> Consult reverse;
+    * creature 'sobre' topic             -> Ask
+    * 'a//' creature 'sobre' topic       -> Ask
+    * 'sobre' topic 'a//' creature       -> Ask reverse
+    * noun 'sobre' topic                 -> Consult
+    * noun 'acerca' 'de' topic           -> Consult
+    * topic 'en' noun                    -> Consult reverse;
 Verb 'abre'
     * noun                               -> Open
-    * 'a//' creature                    -> Open
+    * 'a//' creature                     -> Open
     * noun 'con' held                    -> Unlock;
 VerboIrregular "abrir" with imperativo 'abre';
 Verb 'cierra'
     * noun                               -> Close
-    * noun 'con' 'pestillo'        -> Lock
+    * noun 'con' 'pestillo'              -> Lock
     * noun 'con' held                    -> Lock;
 VerboIrregular "cerrar"  with imperativo 'cierra';
 Verb 'destapa' 'descubre'
-    * noun                -> Open;
+    * noun                               -> Open;
 VerboIrregular "descubrir"  with imperativo 'descubre';
 Verb 'tapa' 'cubre'
-    * noun                -> Close;
+    * noun                               -> Close;
 VerboIrregular "cubrir" with imperativo 'cubre';
 Verb 'entra' 'cruza'
     *                                    -> GoIn
-    * 'en'/'por' noun                      -> Enter ! [infsp] reacomodamiento
-!    * 'en' noun                      -> Enter
-!    * 'por' noun                      -> Enter
-    * 'a//' noun                           -> Enter
+    * 'en'/'por' noun                    -> Enter ! [infsp] reacomodamiento
+!    * 'en' noun                          -> Enter
+!    * 'por' noun                         -> Enter
+    * 'a//' noun                         -> Enter
     * noun                               -> Enter;
 Verb 'metete' 'meterse' 'meterte' 'meterme' 'meteme'
-    * 'en'/'por' noun            -> Enter;
+    * 'en'/'por' noun                    -> Enter;
 VerboIrregular "meter" with imperativo 'metete' 'meterse' 'meterte' 'meterme' 'meteme';
 Verb  'atraviesa'
-    * noun                -> Enter;
+    * noun                               -> Enter;
 VerboIrregular "atravesar" with imperativo 'atraviesa';
 Verb 'sienta' 'echate' 'sientate' 'echarse' 'sentarse' 'echarte' 'sentarte'
     * 'en' noun                          -> Enter;
@@ -505,18 +505,18 @@ VerboIrregular "bajar" with imperativo 'bajate' 'bajarse' 'bajarte';
 VerboIrregular "levantar" with imperativo 'levantate' 'levantarse'
     'levantarte';
 Verb 'baja'                                          ! 021230
-    *                                   -> Bajar
-    * noun                              -> Bajar
-    * 'de' noun                         -> GetOff
-    * 'por' noun                        -> Bajar;
+    *                                    -> Bajar
+    * noun                               -> Bajar
+    * 'de' noun                          -> GetOff
+    * 'por' noun                         -> Bajar;
 Verb 'examina' 'describe' 'inspecciona' 'observa' 'ex' 'x//'
     * noun                               -> Examine
-    * 'a//' creature                    -> Examine;
+    * 'a//' creature                     -> Examine;
 VerboIrregular "examinar" with imperativo 'x//' 'describe' 'ex';
 Verb 'lee'
     * noun                               -> Examine
-    * 'sobre' topic 'en' noun        -> Consult
-    * topic 'en' noun                -> Consult;
+    * 'sobre' topic 'en' noun            -> Consult
+    * topic 'en' noun                    -> Consult;
 Verb 'si' 'sí'
     *                                    -> Yes;
 VerboIrregular "responder ~sí~" with imperativo 'si' 'y//';
@@ -524,52 +524,52 @@ Verb 'nx'
     *                                    -> No;
 VerboIrregular "responder ~no~" with imperativo 'nx';
 Verb 'sorry' 'perdon' 'perdona' 'disculpa'
-    *                                   -> Sorry
-    * topic                             -> Sorry;
+    *                                    -> Sorry
+    * topic                              -> Sorry;
 Verb 'siento' 'lamento'
-    * topic                             -> Sorry;
+    * topic                              -> Sorry;
 Verb 'lo'
-    * 'siento'/'lamento'                -> Sorry
-    * 'siento'/'lamento' topic          -> Sorry;
+    * 'siento'/'lamento'                 -> Sorry
+    * 'siento'/'lamento' topic           -> Sorry;
 !VerboIrregular "disculparte" with imperativo 'sorry' 'perdon';
 
 Verb 'mierda' 'jode' 'joder' 'puta' 'cono' 'cabron' 'puto'
-    *                                   -> Strong
-    * topic                            -> Strong;
+    *                                    -> Strong
+    * topic                              -> Strong;
 Verb 'aburrido' 'tonto' 'bobo' 'idiota'
     *                                    -> Mild
-    * topic                            -> Mild;
+    * topic                              -> Mild;
 Verb 'busca'
     * 'en' noun                          -> Search
-    * topic 'en' noun                 -> Consult
-    * 'en' noun 'sobre' topic        -> Consult
-    * 'en' noun topic            -> Consult
-    * 'en' noun 'acerca' 'de' topic    -> Consult;
+    * topic 'en' noun                    -> Consult
+    * 'en' noun 'sobre' topic            -> Consult
+    * 'en' noun topic                    -> Consult
+    * 'en' noun 'acerca' 'de' topic      -> Consult;
 Verb 'registra' 'rebusca'
-    * 'a//' creature                    -> Search
-    * noun                -> Search
-    * 'en' noun                -> Search;
+    * 'a//' creature                     -> Search
+    * noun                               -> Search
+    * 'en' noun                          -> Search;
 Verb 'ondea' 'sacude' 'agita'
-    * creature                          -> Attack
-    * 'a//' creature                    -> Attack
-    * 'la' 'mano'                       -> WaveHands
-    * 'las' 'manos'                     -> WaveHands
+    * creature                           -> Attack
+    * 'a//' creature                     -> Attack
+    * 'la' 'mano'                        -> WaveHands
+    * 'las' 'manos'                      -> WaveHands
     * noun                               -> Wave;
 VerboIrregular "sacudir" with imperativo 'sacude';
 Verb 'gesticula'
-    *                                   -> WaveHands;
+    *                                    -> WaveHands;
 Verb 'saluda'
-    * 'con' 'la' 'mano'            -> WaveHands;
+    * 'con' 'la' 'mano'                  -> WaveHands;
 Verb 'ajusta' 'fija' 'set'
     * noun                               -> Set
-    * noun 'en'/'a//' topic        -> SetTo;
+    * noun 'en'/'a//' topic              -> SetTo;
 VerboIrregular "ajustar" with imperativo 'set';
 Verb 'pulsa'
     * noun                -> Push;
 Verb 'empuja' 'mueve' 'desplaza' 'menea'
     * noun                               -> Push
-    * multi 'a//' noun                -> Transfer
-    * 'a//' creature                    -> Push
+    * multi 'a//' noun                   -> Transfer
+    * 'a//' creature                     -> Push
     * noun 'hacia' noun                  -> PushDir
     * noun noun                          -> PushDir;
 VerboIrregular "mover" with imperativo 'mueve';
@@ -577,82 +577,82 @@ Verb 'gira'  'atornilla' 'desatornilla'
     * noun                               -> Turn;
 Verb 'conecta'
     * noun                               -> SwitchOn
-    * noun 'a//'/'con' noun         -> Tie;
+    * noun 'a//'/'con' noun              -> Tie;
 Verb 'enciende' 'prende'
-    * switchable            -> SwitchOn
-    * noun                -> Burn;
+    * switchable                         -> SwitchOn
+    * noun                               -> Burn;
 VerboIrregular "encender" with imperativo 'enciende';
 Verb 'desconecta' 'apaga'
     * noun                               -> SwitchOff
-    * 'a//' creature                    -> SwitchOff;
+    * 'a//' creature                     -> SwitchOff;
 Verb 'rompe' 'aplasta' 'golpea'
     'destruye' 'patea' 'pisotea'
     * noun                               -> Attack
-    * 'a//' creature            -> Attack;
+    * 'a//' creature                     -> Attack;
 VerboIrregular "destruir" with imperativo 'destruye';
 Verb 'ataca' 'mata' 'asesina' 'tortura' 'noquea'
-    * 'a//' creature                    -> Attack
-    * noun                              -> Attack;
+    * 'a//' creature                     -> Attack
+    * noun                               -> Attack;
 Verb 'lucha'
-    * 'con' creature                    -> Attack
-    * creature                          -> Attack;
+    * 'con' creature                     -> Attack
+    * creature                           -> Attack;
 Verb 'espera' 'z//'
     *                                    -> Wait;
 VerboIrregular "esperar" with imperativo 'z//';
 Verb 'responde' 'di' 'grita' 'dile'
-    * 'a//' creature topic              -> Answer reverse ! infsp fix , delete 'reverse'
-    * topic 'a//' creature        -> Answer ;
+    * 'a//' creature topic               -> Answer reverse ! infsp fix , delete 'reverse'
+    * topic 'a//' creature               -> Answer ;
 VerboIrregular "decir" with imperativo 'di' 'dile';
 Verb 'cuenta' 'narra' 'explica' 'habla'
-    * creature 'de' topic        -> Tell
-    * creature 'sobre' topic        -> Tell
-    * creature topic                       -> Tell
-    * 'a//' creature 'de'/'sobre' topic -> Tell
-    * 'a//' creature  topic        -> Tell
-    * 'con' creature 'sobre' topic    -> Tell
-    * 'con' creature 'de' topic        -> Tell
+    * creature 'de' topic                -> Tell
+    * creature 'sobre' topic             -> Tell
+    * creature topic                     -> Tell
+    * 'a//' creature 'de'/'sobre' topic  -> Tell
+    * 'a//' creature  topic              -> Tell
+    * 'con' creature 'sobre' topic       -> Tell
+    * 'con' creature 'de' topic          -> Tell
     * 'con' creature 'acerca' 'de' topic -> Tell
-    * 'sobre' topic 'con' creature    -> Tell reverse
+    * 'sobre' topic 'con' creature       -> Tell reverse
     * 'acerca' 'de' topic 'con' creature -> Tell reverse
     * 'de' topic 'con'/'a//' creature    -> Tell reverse
-    * topic 'a//' creature        -> Tell reverse;
+    * topic 'a//' creature               -> Tell reverse;
 VerboIrregular "contar" with imperativo 'cuenta';
 Verb 'pregunta' 'interroga'
-    * creature 'sobre'/'por' topic      -> Ask
+    * creature 'sobre'/'por' topic       -> Ask
     * 'a//' creature 'sobre'/'por' topic -> Ask
     * 'sobre'/'por' topic 'a//' creature -> Ask reverse
-    * topic 'a//' creature        -> Ask reverse
+    * topic 'a//' creature               -> Ask reverse
     * 'a//' creature 'acerca' 'de' topic -> Ask;
 Verb 'pide' 'pidele'
-    * 'a//' creature noun        -> AskFor
-    * noun 'a//' creature        -> AskFor reverse;
+    * 'a//' creature noun                -> AskFor
+    * noun 'a//' creature                -> AskFor reverse;
 VerboIrregular "pedir" with imperativo 'pide' 'pidele';
 Verb 'come' 'comete' 'traga' 'ingiere' 'mastica' 'comerse' 'comerte'
-    * held                -> Eat;
+    * held                               -> Eat;
 VerboIrregular "comer" with imperativo 'comete' 'comerse' 'comerte';
 VerboIrregular "ingerir" with imperativo 'ingiere';
 
 Verb 'duerme' 'ronca' 'descansa'
-    *                    -> Sleep;
+    *                                    -> Sleep;
 VerboIrregular "dormir" with imperativo 'duerme';
 Verb 'canta'
-    *                    -> Sing;
+    *                                    -> Sing;
 Verb 'escala' 'trepa' 
-    * 'a//' noun            -> Climb
-    * noun                                -> Climb
-    * 'por' noun                          -> Climb;
+    * 'a//' noun                         -> Climb
+    * noun                               -> Climb
+    * 'por' noun                         -> Climb;
 Verb 'subete' 'subirse' 'subirte'
-    * 'a//'/'en' noun            -> Enter;
+    * 'a//'/'en' noun                   -> Enter;
 Verb 'sube'
     *                                   -> Subir
     * noun                              -> Enter   ! 021230
     * 'a//' / 'en' / 'por'  noun        -> Enter;
 VerboIrregular "subir" with imperativo 'sube' 'subete' 'subirse' 'subirte';
 Verb 'compra' 'adquiere'
-    * noun                               -> Buy;
+    * noun                              -> Buy;
 VerboIrregular "adquirir" with imperativo 'adquiere';
 Verb 'retuerce' 'aprieta' 'estruja' 'tuerce'
-    * noun                               -> Squeeze
+    * noun                              -> Squeeze
     * 'a//' creature                    -> Squeeze;
 VerboIrregular "apretar" with imperativo 'aprieta';
 VerboIrregular "retorcer" with imperativo 'retuerce';
@@ -674,25 +674,25 @@ Verb 'reza' 'ora'
 Verb 'despierta' 'espabila' 
     *                                    -> Wake
     * creature                           -> WakeOther
-    * 'a//' creature                    -> WakeOther;
+    * 'a//' creature                     -> WakeOther;
 Verb 'espabilate' 'espabilarse' 'espabilarte'
     *                    -> Wake;
 VerboIrregular "despertar" with imperativo 'despierta' 'espabilate'
     'espabilarse' 'espabilarte';
 Verb 'besa' 'abraza'
     * creature                           -> Kiss
-    * 'a//' creature                    -> Kiss;
+    * 'a//' creature                     -> Kiss;
 Verb 'piensa'
     *                                    -> Think;
 VerboIrregular "pensar" with imperativo 'piensa';
 Verb 'huele' 'olfatea'
     *                                    -> Smell
-    * 'a//' noun            -> Smell
+    * 'a//' noun                         -> Smell
     * noun                               -> Smell;
 VerboIrregular "oler" with imperativo 'huele';
 Verb 'escucha' 'oye'
     *                                    -> Listen
-    * 'a//' noun            -> Listen
+    * 'a//' noun                         -> Listen
     * noun                               -> Listen;
 VerboIrregular "oir" with imperativo 'oye';
 Verb 'saborea' 'paladea' 'prueba' 'lame'
@@ -701,38 +701,38 @@ Verb 'saborea' 'paladea' 'prueba' 'lame'
 VerboIrregular "probar" with imperativo 'prueba';
 Verb 'toca' 'palpa'
     * noun                               -> Touch
-    * 'a//' creature                    -> Touch;
+    * 'a//' creature                     -> Touch;
 Verb 'lava' 'limpia' 'pule' 'abrillanta' 'friega' 'frota'
     * noun                               -> Rub
-    * 'a//' creature                    -> Rub;
+    * 'a//' creature                     -> Rub;
 VerboIrregular "pulir" with imperativo 'pule';
 VerboIrregular "fregar" with imperativo 'friega';
 Verb 'ata' 'enlaza' 'enchufa' 'une'
     * noun                               -> Tie
-    * 'a//' creature                    -> Tie
-    * 'a//' creature 'a//' noun         -> Tie
+    * 'a//' creature                     -> Tie
+    * 'a//' creature 'a//' noun          -> Tie
     * noun 'a//' noun                      -> Tie;
 VerboIrregular "unir" with imperativo 'une';
 Verb 'quema'
     * noun                               -> Burn
-    * 'a//' creature                    -> Burn
-    * 'a//' creature 'con' held         -> Burn
+    * 'a//' creature                     -> Burn
+    * 'a//' creature 'con' held          -> Burn
     * noun 'con' held                    -> Burn;
 Verb 'bebe'
     * noun                               -> Drink;
 Verb 'llena' 'rellena'
-    * noun                           -> Fill;
+    * noun                               -> Fill;
 Verb 'corta' 'rasga' 
     * noun                               -> Cut
     * noun 'con' held                    -> Cut;
 Verb 'salta' 'brinca'
     *                                    -> Jump
     * noun                               -> JumpOver
-    * 'a//' noun                          -> Enter
+    * 'a//' noun                         -> Enter
     * 'sobre' noun                       -> JumpOver
-    * 'por' 'encima' 'de' noun        -> JumpOver;
+    * 'por' 'encima' 'de' noun           -> JumpOver;
 Verb 'cava' 'excava'
-    * 'en' noun                -> Dig
+    * 'en' noun                         -> Dig
     * noun                              -> Dig
     * noun 'con' held                   -> Dig
     * 'en' noun 'con' held              -> Dig;
@@ -769,26 +769,26 @@ Verb meta 'xlista'
 !  Final task: provide trivial routines if the user hasn't already:
 ! ----------------------------------------------------------------------------
 
-#Stub TimePasses    0;
-#Stub Amusing    0;
-#Stub DeathMessage   0;
-#Stub DarkToDark 0;
-#Stub NewRoom      0;
-#Stub LookRoutine     0;
-#Stub AfterLife         0;
-#Stub GamePreRoutine  0;
-#Stub GamePostRoutine 0;
-#Stub AfterPrompt    0;
-#Stub BeforeParsing   0;
-#Stub PrintTaskName  1;
-#Stub InScope       1;
-#Stub UnknownVerb 1;
-#Stub PrintVerb    1;
-#Stub ParserError     1;
-#Stub ParseNumber 2;
-#Stub ChooseObjects   2;
-#Stub PreguntarPreposicion 0;
-#Stub MirarHaciaSub   1; ! [INFSP TODO] esto va?
+#Stub TimePasses            0;
+#Stub Amusing               0;
+#Stub DeathMessage          0;
+#Stub DarkToDark            0;
+#Stub NewRoom               0;
+#Stub LookRoutine           0;
+#Stub AfterLife             0;
+#Stub GamePreRoutine        0;
+#Stub GamePostRoutine       0;
+#Stub AfterPrompt           0;
+#Stub BeforeParsing         0;
+#Stub PrintTaskName         1;
+#Stub InScope               1;
+#Stub UnknownVerb           1;
+#Stub PrintVerb             1;
+#Stub ParserError           1;
+#Stub ParseNumber           2;
+#Stub ChooseObjects         2;
+#Stub PreguntarPreposicion  0;
+#Stub MirarHaciaSub         1; ! [INFSP TODO] esto va?
 
 #Ifndef PrintRank;
 ! Constant Make__PR;

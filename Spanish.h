@@ -204,58 +204,58 @@ CompassDirection -> out_obj "exterior"
 ! ---------------------------------------------------------------------------
 !   Parte II.   Vocabulario
 ! ---------------------------------------------------------------------------
-Constant AGAIN1__WD = 'repetir';
-Constant AGAIN2__WD = 're';
-Constant AGAIN3__WD = 'g//';
-Constant OOPS1__WD    = 'oops';
-Constant OOPS2__WD    = 'epa';
-Constant OOPS3__WD    = 'eepa';
-Constant UNDO1__WD  = 'undo';
-Constant UNDO2__WD  = 'deshacer';
-Constant UNDO3__WD  = 'anular';
+Constant AGAIN1__WD      = 'repetir';
+Constant AGAIN2__WD      = 're';
+Constant AGAIN3__WD      = 'g//';
+Constant OOPS1__WD       = 'oops';
+Constant OOPS2__WD       = 'epa';
+Constant OOPS3__WD       = 'eepa';
+Constant UNDO1__WD       = 'undo';
+Constant UNDO2__WD       = 'deshacer';
+Constant UNDO3__WD       = 'anular';
 
-Constant ALL1__WD    = 'todos';
-Constant ALL2__WD    = 'todas';
-Constant ALL3__WD    = 'todo';
-Constant ALL4__WD    = 'ambos';
-Constant ALL5__WD    = 'ambas';
-Constant AND1__WD       = 'y//';
-Constant AND2__WD       = 'y//';
-Constant AND3__WD       = 'e//';
-Constant BUT1__WD   = 'excepto';
-Constant BUT2__WD   = 'menos';
-Constant BUT3__WD   = 'salvo';
-Constant ME1__WD      = '-me';
-Constant ME2__WD      = '-te';
-Constant ME3__WD      = '-se';
-Constant OF1__WD      = '.de';       ! no usados nunca, pues provocan
-Constant OF2__WD      = '.de';       ! interferencia con la preposición "de"
-Constant OF3__WD      = '.de';       ! usada por algunos verbos, como en
-Constant OF4__WD      = '.de';       ! "saca objeto de la caja"
-Constant OTHER1__WD    = 'otro';
-Constant OTHER2__WD    = 'otra';
-Constant OTHER3__WD    = 'otro';
-Constant THEN1__WD = 'ydespues';
-Constant DESPUES11_WD = 'despues';
-Constant THEN2__WD = 'yluego';
-Constant DESPUES21_WD = 'luego';
-Constant THEN3__WD = 'yentonces';
-Constant DESPUES31_WD = 'entonces';
+Constant ALL1__WD        = 'todos';
+Constant ALL2__WD        = 'todas';
+Constant ALL3__WD        = 'todo';
+Constant ALL4__WD        = 'ambos';
+Constant ALL5__WD        = 'ambas';
+Constant AND1__WD        = 'y//';
+Constant AND2__WD        = 'y//';
+Constant AND3__WD        = 'e//';
+Constant BUT1__WD        = 'excepto';
+Constant BUT2__WD        = 'menos';
+Constant BUT3__WD        = 'salvo';
+Constant ME1__WD         = '-me';
+Constant ME2__WD         = '-te';
+Constant ME3__WD         = '-se';
+Constant OF1__WD         = '.de';       ! no usados nunca, pues provocan
+Constant OF2__WD         = '.de';       ! interferencia con la preposición "de"
+Constant OF3__WD         = '.de';       ! usada por algunos verbos, como en
+Constant OF4__WD         = '.de';       ! "saca objeto de la caja"
+Constant OTHER1__WD      = 'otro';
+Constant OTHER2__WD      = 'otra';
+Constant OTHER3__WD      = 'otro';
+Constant THEN1__WD       = 'ydespues';
+Constant DESPUES11_WD    = 'despues';
+Constant THEN2__WD       = 'yluego';
+Constant DESPUES21_WD    = 'luego';
+Constant THEN3__WD       = 'yentonces';
+Constant DESPUES31_WD    = 'entonces';
 
-Constant NO1__WD      = 'n//';
-Constant NO2__WD      = 'no';
-Constant NO3__WD      = 'no';
-Constant YES1__WD      = 's//';
-Constant YES2__WD      = 'si';
-Constant YES3__WD      = 'sí';
+Constant NO1__WD         = 'n//';
+Constant NO2__WD         = 'no';
+Constant NO3__WD         = 'no';
+Constant YES1__WD        = 's//';
+Constant YES2__WD        = 'si';
+Constant YES3__WD        = 'sí';
 
-Constant AMUSING__WD = 'curiosidades';
+Constant AMUSING__WD     = 'curiosidades';
 Constant FULLSCORE1__WD  = 'puntuacion';
 Constant FULLSCORE2__WD  = 'punt';
-Constant QUIT1__WD    = 'q//';
-Constant QUIT2__WD    = 'terminar';
-Constant RESTART__WD    = 'reiniciar';
-Constant RESTORE__WD    = 'recuperar';
+Constant QUIT1__WD       = 'q//';
+Constant QUIT2__WD       = 'terminar';
+Constant RESTART__WD     = 'reiniciar';
+Constant RESTORE__WD     = 'recuperar';
 
 Array LanguagePronouns table
 
@@ -306,14 +306,14 @@ Array LanguageDescriptors table
     'algún'  $$100000100000    INDEFART_PK     NULL
    'algunos' $$000100000100    INDEFART_PK     NULL
    'algunas' $$000010000010    INDEFART_PK     NULL
- 'encendido' $$100000100000    light             NULL
- 'encendida' $$010000010000    light             NULL
-'encendidos' $$000100000100    light             NULL
-'encendidas' $$000010000010    light             NULL
-   'apagado' $$100000100000    (-light)          NULL
-   'apagada' $$010000010000    (-light)          NULL
-  'apagados' $$000100000100    (-light)          NULL
-  'apagadas' $$000010000010    (-light)          NULL;
+ 'encendido' $$100000100000    light           NULL
+ 'encendida' $$010000010000    light           NULL
+'encendidos' $$000100000100    light           NULL
+'encendidas' $$000010000010    light           NULL
+   'apagado' $$100000100000    (-light)        NULL
+   'apagada' $$010000010000    (-light)        NULL
+  'apagados' $$000100000100    (-light)        NULL
+  'apagadas' $$000010000010    (-light)        NULL;
 
 Array LanguageNumbers table
     'un' 1 'uno' 1 'una' 1 'dos' 2 'tres' 3 'cuatro' 4 'cinco' 5
@@ -981,30 +981,30 @@ Constant LanguageContractionForms = 1;     ! Para el español
 
 Array LanguageArticles -->
     ! Forma de contracción 0:
-    ! Cdef   Def  Indef  
-    "El " "el " "un "    
-    "La " "la " "una "   
-    "Los " "los " "unos "  
-    "Las " "las " "unas ";
+    ! Cdef   Def   Indef
+    "El "    "el   " "un "
+    "La "    "la   " "una "
+    "Los "   "los  " "unos "
+    "Las "   "las  " "unas ";
 
                    !             a           i
                    !             s     p     s     p
-                   !             m f n m f n m f n m f n                 
+                   !             m f n m f n m f n m f n
 Array LanguageGNAsToArticles --> 0 1 0 2 3 2 0 1 0 2 3 2;
 
 [ LanguageDirection d; ! [INFSP] Se agregaron los articulos, para una correcta impresion.
     switch(d)          !         Usado en PrintCommand y en Salidas.
- {   n_to: print "al norte";
-     s_to: print "al sur";
-     e_to: print "al este";
-     w_to: print "al oeste";
-     ne_to: print "al nordeste";
-     nw_to: print "al noroeste";
-     se_to: print "al sudeste";
-     sw_to: print "al suroeste";
-     u_to: print "arriba";
-     d_to: print "abajo";
-     in_to: print "dentro";
+ {   n_to:   print "al norte";
+     s_to:   print "al sur";
+     e_to:   print "al este";
+     w_to:   print "al oeste";
+     ne_to:  print "al nordeste";
+     nw_to:  print "al noroeste";
+     se_to:  print "al sudeste";
+     sw_to:  print "al suroeste";
+     u_to:   print "arriba";
+     d_to:   print "abajo";
+     in_to:  print "dentro";
      out_to: print "fuera";
      default: return RunTimeError(9,d);
     }
@@ -1013,16 +1013,16 @@ Array LanguageGNAsToArticles --> 0 1 0 2 3 2 0 1 0 2 3 2;
 [ LanguageNumber n venti m;
     if (n==0) { print "cero"; rfalse; }
     if (n<0) { print "menos "; n=-n; }
-    if (n>=1000) { 
+    if (n>=1000) {
         if (n<2000) print "mil";
-        else { LanguageNumber(n/1000,1); print " mil";} 
-        n=n%1000; 
+        else { LanguageNumber(n/1000,1); print " mil";}
+        n=n%1000;
         if (n~=0) print " ";
         }
-    if (n>=100)  { 
-     CientosEspanol(n/100); 
+    if (n>=100)  {
+     CientosEspanol(n/100);
          if (n%100~=0) print " ";
-     n=n%100; 
+     n=n%100;
     }
     if (n==0) rfalse;
 
@@ -1043,7 +1043,7 @@ Array LanguageGNAsToArticles --> 0 1 0 2 3 2 0 1 0 2 3 2;
           if (m==8) print "ochenta";
           if (m==9) print "noventa";
           if (n%10==0) rfalse;
-          if (m>2) print " y "; 
+          if (m>2) print " y ";
           DigitoEspanol(n%10, (m==2)&&(venti==0)); rfalse;
     }
     if (n==10) { print "diez"; rfalse; }
@@ -1060,15 +1060,15 @@ Array LanguageGNAsToArticles --> 0 1 0 2 3 2 0 1 0 2 3 2;
 
 [ DigitoEspanol n venti;
     if (n==1) { print "un"; rfalse; }
-    if (n==2) { 
+    if (n==2) {
          if (venti) {print "dós";} else {print "dos"; };
          rfalse; }
-    if (n==3) { 
+    if (n==3) {
          if (venti) {print "trés";} else {print "tres"; };
          rfalse; }
     if (n==4) { print "cuatro"; rfalse; }
     if (n==5) { print "cinco"; rfalse; }
-    if (n==6) { 
+    if (n==6) {
          if (venti) {print "séis";} else {print "seis"; };
          rfalse; }
     if (n==7) { print "siete"; rfalse; }
@@ -1101,23 +1101,23 @@ print "cientos"; rfalse;
 
     if (ImprimirIrregular(i)==0){
         !print "^   LanguageVerb: Verbo no es irregular.^"; ! infsp debug
-      
+
       ! Tatar de matchear con la brújula - 807.7 infsp
       objectloop (aux ofclass CompassDirection){
         if (WordInProperty(i, aux, name)) {
           print "ir hacia algún lado";
 !          !LanguageDirection (aux.door_dir); ! the direction name as adverb
           rtrue; ! no avanzar más en la rutina
-        }    
+        }
        }
-       
+
        ! Un ultimo intento, con una rutina stub a proveer por el autor
        if (PrintVerb(i)==0){
          print (address) i; print "r";
         }
     }
      if (i=='mete') rtrue;
-         
+
 #ifdef TARGET_ZCODE;
     ! Comprobemos si era un verbo reflexivo (-te)
     texto_impreso-->0 = 50;
@@ -1137,7 +1137,7 @@ print "cientos"; rfalse;
 #ifdef TARGET_GLULX;
     aux=PrintAnyToArray(texto_impreso, 50, i);
     if ((texto_impreso->(aux-1)=='e')&&
-        (texto_impreso->(aux-2) == 't' or 's' or 'm')) 
+        (texto_impreso->(aux-2) == 't' or 's' or 'm'))
     {
        if (actor ~= player) print "se";
         else print (string) PARTICULA_TE;
@@ -1170,7 +1170,7 @@ print "cientos"; rfalse;
    if (WordInProperty(v, i, imperativo)) {
      if (i.&short_name~=0) return(PrintOrRun(i, short_name, 1));
      else { print (name) i; rtrue;}}
-     
+
   rfalse;
 ];
 
@@ -1283,21 +1283,21 @@ Constant COMMA__TX     = ", ";
     gna=GetGNAOfObject(obj);
     switch(gna)
     {
-     0,6: print "o";
-     1,7: print "a";
-     3,9: print "os";
+     0,6:  print "o";
+     1,7:  print "a";
+     3,9:  print "os";
      4,10: print "as";
     }
-];    
+];
 
 [ e obj gna;
 
     gna=GetGNAOfObject(obj);
     switch(gna)
     {
-     0,6: print "e";
-     1,7: print "a";
-     3,9: print "es";
+     0,6:  print "e";
+     1,7:  print "a";
+     3,9:  print "es";
      4,10: print "as";
     }
 ];
@@ -1433,7 +1433,7 @@ Constant COMMA__TX     = ", ";
       PrintAnyToArray(texto_impreso, 50, Defart, obj);! 070809 infsp fix: corrige mal funcionamiento con Propios - gracias Eliuk
       ! print "^  ";for (i=0:i<2:i++) print (char)texto_impreso->i;print "   "; ! infsp debug
     #endif; !TARGET_
-    
+
     ! ELIUK: aqui se decide si se pone mayuscula o no
     if (flag) { print "A"; } ! 'flag' activado
     else { print "a"; }      ! 'flag' desactivado
@@ -1498,9 +1498,9 @@ Constant COMMA__TX     = ", ";
     gna=GetGNAOfObject(obj);
     switch(gna)
     {
-     0,6: print "lo";
-     1,7: print "la";
-     3,9: print "los";
+     0,6:  print "lo";
+     1,7:  print "la";
+     3,9:  print "los";
      4,10: print "las";
     }
 ];
@@ -1533,7 +1533,7 @@ Constant COMMA__TX     = ", ";
 ! name del objeto directo si lo había, para terminar la pregunta
 ! cerrando la interrogación.
 !
-! IniciarPregunta, lo que hace es: 
+! IniciarPregunta, lo que hace es:
 !
 ! 1) busca preposiciones en el patrón que ha encajado, si las
 ! encuentra, la pregunta debe comenzar por alguna partícula
@@ -1556,7 +1556,7 @@ Constant COMMA__TX     = ", ";
 [ IdiomaPreguntarPrep prepos action;
 
     if (PreguntarPreposicion(prepos, action)) return;
-!    print "^IPPrep: action: ", (DebugAction)action, "  Prepos: ",(address)prepos,"^"; ! infsp debug 
+!    print "^IPPrep: action: ", (DebugAction)action, "  Prepos: ",(address)prepos,"^"; ! infsp debug
     switch (prepos)
     {
      'de': print "De dónde";
@@ -1577,7 +1577,7 @@ Constant COMMA__TX     = ", ";
            ##ThrowAt, ##Give, ##Show, ##Answer, ##Tell, ##Ask:
                                   print "A quién";
            ##Search:              print "A través de qué";
-           ##Tie:                 print "A qué"; 
+           ##Tie:                 print "A qué";
            ##Transfer,##Enter:    print "A dónde";
            default:               print "A quién";
        };
@@ -1591,7 +1591,7 @@ Constant COMMA__TX     = ", ";
 ! Ej: 'pon' noun 'en/sobre' noun . Antes usando 'sobre' (segundo token) no andaba.
 ! (devolvia NULL)
 
-[ AveriguarPreposicion 
+[ AveriguarPreposicion
     i k p ;
 
 !    print " ",pattern-->(pcount-1)," ^"; ![infsp] debug
@@ -1600,7 +1600,7 @@ Constant COMMA__TX     = ", ";
     for (k=pcount:k>=1:k--){
 !        print "^AP: k:",k; ! infsp debug
        i=pattern-->k;
-!        print "^ i:",(address)No__Dword(i-REPARSE_CODE); ! infsp debug 
+!        print "^ i:",(address)No__Dword(i-REPARSE_CODE); ! infsp debug
        if ( i == PATTERN_NULL) continue;
        if (i>=REPARSE_CODE)
            p=No__Dword(i-REPARSE_CODE);
@@ -1614,10 +1614,10 @@ Constant COMMA__TX     = ", ";
     i k p found;
     p=NULL;
     for (k=pcount:k>=1:k--)
-    { 
+    {
 !     print "^AP: k:",k; ! infsp debug
      i=pattern-->k;
-!    print "^ i:",i; ! infsp debug 
+!    print "^ i:",i; ! infsp debug
    if (pattern-->k == PATTERN_NULL) continue;
 !    i=pattern-->k;
         if (i>=REPARSE_CODE)
@@ -1630,7 +1630,7 @@ Constant COMMA__TX     = ", ";
 !    print "APP: Primera prep: ",(address) p; ! infsp debug
 !    print " / found :",found; ! infsp debug
 !    print " / pcount :",pcount,"^"; ! infsp debug
-    
+
     if (found==(pcount -1)) return NULL;
     else return p;
 ];
@@ -1654,7 +1654,7 @@ Constant COMMA__TX     = ", ";
       return 1;
     }
     return 0;
-    
+
 ];
 
 [ IdiomaImprimirComando from i k spacing_flag prep;
@@ -1664,10 +1664,10 @@ Constant COMMA__TX     = ", ";
       LanguageVerb(i);
       from++; spacing_flag = true;
   }
-  
+
 ! print "^Valor de from: ",from,"^"; ! infsp debug
 ! print "Valor de pcount: ",pcount,"^"; ! infsp debug
-  
+
   for (k=from:k<pcount:k++){
      i=pattern-->k;
 !     print "^IIC: i: ",  i, "^"; ! infsp debug
@@ -1717,19 +1717,19 @@ Constant COMMA__TX     = ", ";
 #ifdef DEBUG;
     aux=debug_flag; debug_flag=0;
 #endif;
-        switch(obj.gender) 
+        switch(obj.gender)
         {
           1: give obj ~female ~pluralname; !infsp fix for I7 compatibility (en I7 no se puede asignar el 0 a gender, de 1 para arriba si)
-          2: give obj female ~pluralname;!print " FEMALE GIVEN "; !infsp debug
-          3: give obj ~female pluralname;
-          4: give obj female pluralname;
+          2: give obj  female ~pluralname;!print " FEMALE GIVEN "; !infsp debug
+          3: give obj ~female  pluralname;
+          4: give obj  female  pluralname;
         }
 #ifdef DEBUG;
     debug_flag=aux;
 #endif;
         rfalse;
     }
-    
+
     else{
 !    if (parser_trace>=10)
 !        print "[", obj, " no tiene la propiedad ~genero~.]";
@@ -1743,7 +1743,7 @@ Constant COMMA__TX     = ", ";
 ! player de la lista, y los objetos de scenery. Solo para inform 6
 ! Inform 7 tiene su propio ChooseObjects, ver Cap 16.16
 [ ChooseObjects obj codigo prio;
-    
+
 !    prio=ChooseObjects2(obj,codigo); ! [TODO] si ChooseObjects estuviera usada por otra libreria, retocar aqui
 !    print "^[ElijeObjetos : priority = ",prio," (initial)"; ! infsp debug
     if (codigo>=2){
@@ -1773,7 +1773,7 @@ Constant COMMA__TX     = ", ";
 !-------------------------------------------------------------------------------
 #ifdef SIN_MENSAJES;
   Message "> Spanish: AVISO - Omitiendo los mensajes estandares de la libreria";
-#ifnot; 
+#ifnot;
 
 Constant FORMER__TX    = "tu antiguo ~yo~";
 Constant YOURSELF__TX  = "ti mismo";
@@ -1945,7 +1945,7 @@ Constant PARTICULA_TE  = "te";
     if (x1 has container) "(te metes en ", (the) x1, ")^";
     "(entras en ", (the) x1, ")^";
     }
-    
+
   Examine:
     !  1: Error, el jugador intenta examinar un objeto, pero está a
     !     oscuras.
@@ -2118,7 +2118,7 @@ Constant PARTICULA_TE  = "te";
     ! en una localidad. Junto a cada mensaje se comenta qué
     ! condiciones deben darse en ese objeto para que se muestre ese
     ! mensaje aclaratorio
-    
+
     switch(n)
     {
      1: print " (alumbrando)";
@@ -2148,7 +2148,7 @@ Constant PARTICULA_TE  = "te";
 ! ************************************
 !  NO SE ACONSEJA CAMBIAR ESTOS
 ! ************************************
-    
+
      8: print " (alumbrando y que llevas puest", (o) x1;
     ! El objeto tiene "luz" y "puesto"
      9: print " (alumbrando";
@@ -2187,7 +2187,7 @@ Constant PARTICULA_TE  = "te";
     ! Como el 21, pero en otra modalidad (que se activa si
     ! EscribirListaDesde es llamada sin el modo BREVE_BIT)
     }
-    
+
  LMode1:
     ! La acción ModoM1 se genera ante el comando BREVE (o NORMAL). La
     ! librería imprime la constante Historia y a continuación este
@@ -2209,7 +2209,7 @@ Constant PARTICULA_TE  = "te";
     ! mensaje.
     " está ahora en su modo ~superbreve~, que siempre da descripciones
     cortas de los lugares (incluso si nunca habías estado antes).";
-    
+
    Lock:
     ! EcharCerrojo se genera con CIERRA <objeto> CON <objeto2>, o
     ! tambien ante ECHA CERROJO A <objeto>. (sin especificar un
@@ -2308,7 +2308,7 @@ Constant PARTICULA_TE  = "te";
 
   Mild:        "Bastante.";
   ! Y esta si usa como primera palabra algún insulto más suave
-  
+
 !================================================================
 ! MISCELANEA
 !================================================================
@@ -2333,12 +2333,12 @@ Constant PARTICULA_TE  = "te";
     ! El player ha usado objetos multiples, pero por alguna razón
     ! la lista del parser está vacía.
 
-     3: 
+     3:
 !         TextoLlamativo(" Has muerto ");
          print " Has muerto ";
     ! Mensaje fin de juego. Has muerto.
 
-     4: 
+     4:
 !          TextoLlamativo(" Has ganado ");
           print " Has ganado ";
     ! Mensaje fin de juego de victoria.
@@ -2354,10 +2354,10 @@ Constant PARTICULA_TE  = "te";
          if (TASKS_PROVIDED==0)
            print ", ver la PUNTUACIÓN de este juego";
     !  #ENDIF; ! NO_PUNTUACION
-    
+
          if (deadflag==2 && AMUSING_PROVIDED==0)
             print ", ver algunas CURIOSIDADES";
-    
+
       " o TERMINAR?";
 
      6: "[Tu intérprete no puede ~deshacer~ acciones, ¡lo siento!]";
@@ -2400,7 +2400,7 @@ Constant PARTICULA_TE  = "te";
     !   No veo eso por aquí
     !   > EEPA MANZANA
     !   Sacas la manzana verde de la cesta de mimbre.
-    
+
      15: "No te preocupes.";
     ! Si el player pone EEPA sólo (sin especificar la palabra
     ! corregida)
@@ -2452,7 +2452,7 @@ Constant PARTICULA_TE  = "te";
     ! ese objeto antes de efectuar la acción. En este mensaje se
     ! avisa al player de esta intención.
 
-! ================================================================    
+! ================================================================
 ! ERRORES DE PARSING
 ! Estos errores son generados por la librería, a menos que el
 ! programador proporcione su propia función ParserError para
@@ -2464,8 +2464,8 @@ Constant PARTICULA_TE  = "te";
     "No entendí esa frase.";
 
      28:! Al parser le sobran palabras, aunque ha entendido gran parte
-    ! de la orden. 
-        
+    ! de la orden.
+
     print "Intenta de nuevo, porque sólo te pude entender: ";
 
      29: ! El parser esperaba un token de tipo número
@@ -2646,14 +2646,14 @@ Constant PARTICULA_TE  = "te";
     !
     "(Ya que ha ocurrido algo dramático, se ha recortado la lista
     de objetos sobre los que actuabas)";
-    
+
      52: ! En los menús, se espera a que el player escriba un número
     ! para mostrar una entrada del menú. Si pulsa un numero
     ! incorrecto, se saca este mensaje. El parámetro x1 contiene
     ! el número más alto válido
     "^Escribe un número del 1 al ", x1,
      ", 0 para volver a mostrarlo, o pulsa Intro.";
-    
+
      53: ! Mensaje que muestra el sistema de menús cuando espera una
     ! tecla
      "^[Por favor, pulsa ESPACIO]";
@@ -2662,8 +2662,8 @@ Constant PARTICULA_TE  = "te";
      55: "[Comentario NO guardado]";
      56: print ".^";
      57: print "?^";
-    }        
-    
+    }
+
   No,Yes:      "Sólo era una pregunta retórica.";
   ! Cuando el jugador pone SI o NO, a secas, se genera esta
   ! acción. Está pensado por si el juego suelta una frase del estilo
@@ -2678,7 +2678,7 @@ Constant PARTICULA_TE  = "te";
 
   NotifyOff:
     "Notificación de puntuación desactivada.";
-    
+
  Objects:
     ! Ante el verbo "OBJETOS" se genera esta acción, que muestra una
     ! lista de todos los objetos que el jugador ha manipulado a lo
@@ -2710,7 +2710,7 @@ Constant PARTICULA_TE  = "te";
      8: print "   (ahora dentro ", (del) x1, ")";
      9: print "   (ahora en ", (the) x1, ")";
 !     10: print "   (perdid", (o) x1, ")";
-      10: print "   (perdido)"; ! [infsp] fixed
+    10: print "   (perdido)"; ! [infsp] fixed
 }
 
   Open:
@@ -2738,7 +2738,7 @@ Constant PARTICULA_TE  = "te";
   Order:
     print_ret (The) x1, " tiene", (n) x1, " mejores cosas que hacer.";
 
-  Places: 
+  Places:
     ! El verbo "LUGARES" muestra un listado de los lugares que el
     ! jugador ha visitado. Aquí debemos escribir el texto
     ! introductorio a esa lista.
@@ -2754,7 +2754,7 @@ Constant PARTICULA_TE  = "te";
     ! El prompt aparece justo antes de pedir una nueva línea al
     ! jugador. Puede definirse para que sea una frase, o se genere una
     ! frase aleatoria en cada turno.
-    
+
    Pronouns:
     ! Esta acción (generada por el verbo PRONOMBRES) muestra una lista
     ! de qué significa en ese momento para el parser cada proname
@@ -2773,7 +2773,7 @@ Constant PARTICULA_TE  = "te";
      4: "el juego no conoce ningún pronombre.";
      5:  ".";
     }
-    
+
   Pull, Push, Turn:
   ! Las acciones Tirar, Empujar y Girar generan todas ellas los
   ! mismos mensajes, pero pueden darse 4 casos:
@@ -2791,7 +2791,7 @@ Constant PARTICULA_TE  = "te";
       4: "Eso sería, como poco, maleducado.";
     }
 
-! Push: see Pull    
+! Push: see Pull
 
   PushDir:
   ! La acción EmpujarDir se genera ante frases como EMPUJA EL COCHE
@@ -2809,7 +2809,7 @@ Constant PARTICULA_TE  = "te";
      2: "Eso no es una dirección.";
      3: "No, no puedes en esa dirección.";
     }
-   
+
  PutOn:
     ! 1: Error, el objeto no está en poder del jugador. [Nota,
     !    conviene mirar en este caso si el objeto es animado o no,
@@ -2846,7 +2846,7 @@ Constant PARTICULA_TE  = "te";
      7: "Hecho.";
      8: "Colocas ", (the) x1, " sobre ", (the) second, ".";
     }
-   
+
  Quit:
     !  1: Respuesta al comando FIN
     !  2: Respuesta si el jugador escribe algo distinto de "si" o "no"
@@ -2855,7 +2855,7 @@ Constant PARTICULA_TE  = "te";
      1: print "Por favor, responde sí o no.";
      2: print "¿Realmente quieres abandonar el juego? ";  ! ELIUK BLAU: antes "Seguro que..."
     }
-    
+
  Remove:
     ! 2 mensajes de error y 1 de exito
     !   1: El recipiente que contiene el objeto que el jugador quiere
@@ -2978,7 +2978,7 @@ Constant PARTICULA_TE  = "te";
   SetTo:      "Eso no puede regularse a ningún valor.";
   ! PonerA sale ante la frase AJUSTA DIAL A 23 o FIJA CONTROL EN
   ! ACTIVADO, o PON REGULADOR A 30
-  
+
   Show:
     ! 1: Error, el jugador intenta mostrar un objeto que no tiene.
     ! 2: Aviso, se ha enviado la acción Mostrar al PNJ, pero este no
@@ -2989,7 +2989,7 @@ Constant PARTICULA_TE  = "te";
      1: "No tienes ", (the)x1, ".";
      2: print_ret (The) x1, " no muestra", (n) x1, " interés.";
     }
-    
+
   Sing:         "Cantas fatal.";
   Sleep:         "No estás especialmente somnolient", (o) player, ".";
   Smell:          "No hueles nada extraño.";
@@ -3041,7 +3041,7 @@ Constant PARTICULA_TE  = "te";
      2: print_ret "Ya estaba", (n) x1, " encendid", (o) x1, ".";
      3: "Enciendes ", (the) x1, ".";
     }
-    
+
     Take:
     ! Hay 13 casos diferentes. Se trata de 1 mensaje de éxito y 11
     ! mensajes de error y un aviso
@@ -3095,7 +3095,7 @@ Constant PARTICULA_TE  = "te";
     }
 
    Taste: "No saboreas nada inesperado.";
-  
+
    Tell:
     ! Dos casos:
     !  1: El jugador habla consigo mismo
@@ -3109,7 +3109,7 @@ Constant PARTICULA_TE  = "te";
      1: "Hablas sol", (o) player, " durante un rato.";
      2: "No has provocado ninguna reacción.";
     }
-    
+
    Think:        "Vaya. Qué buena idea.";
    ThrowAt:
     ! Dos casos:
@@ -3160,7 +3160,7 @@ Constant PARTICULA_TE  = "te";
 
  VagueGo: ! El jugador ha dicho IR sin especificar a dónde
     "Tienes que especificar en qué dirección ir.";
-    
+
  Verify:
     ! 1: Éxito
     ! 2: Error en la verificación
@@ -3207,10 +3207,10 @@ Constant PARTICULA_TE  = "te";
 
 
 ! ---------------------------------------------------------------------------
-! Otras rutinas de soporte para el AUTOR de Aventuras 
+! Otras rutinas de soporte para el AUTOR de Aventuras
 
 [ TextoLlamativo txt;
-    ! Imprime un texto rodeado de asteriscos y en negrita. 
+    ! Imprime un texto rodeado de asteriscos y en negrita.
     ! Puedes cambiarlo si quieres que aparezcan en otros formatos.
 #ifdef TARGET_ZCODE;
     #IFV5; style bold; #ENDIF;
@@ -3265,42 +3265,42 @@ Constant PARTICULA_TE  = "te";
 ];
 
 [ ImprimirListaDudosos conjuncion
-	i ii k marker punt_max num_objs chk_class;
+    i ii k marker punt_max num_objs chk_class;
 
-	marker = 0;
+    marker = 0;
 
-	for (i = 0, punt_max = -1: i < number_matched: i++) {
+    for (i = 0, punt_max = -1: i < number_matched: i++) {
 
-		if (match_scores-->i > punt_max) {
-		  punt_max = match_scores-->i;
-		  num_objs = 1;
-		}
-		else if (match_scores-->i == punt_max)
-		  num_objs++;
-	}
+        if (match_scores-->i > punt_max) {
+          punt_max = match_scores-->i;
+          num_objs = 1;
+        }
+        else if (match_scores-->i == punt_max)
+          num_objs++;
+    }
 
-	chk_class = false;
-	if (num_objs >= number_of_classes)
-	{
-	   num_objs = number_of_classes;
-	   chk_class=true;
-	}
+    chk_class = false;
+    if (num_objs >= number_of_classes)
+    {
+       num_objs = number_of_classes;
+       chk_class=true;
+    }
 
-	for (i = 1, ii = 0 : i <= number_of_classes: i++)
-	{
+    for (i = 1, ii = 0 : i <= number_of_classes: i++)
+    {
 
-	   while (((match_classes-->marker) ~= i)
-		&& ((match_classes-->marker) ~= -i)) marker++;
-		k=match_list-->marker;
+       while (((match_classes-->marker) ~= i)
+        && ((match_classes-->marker) ~= -i)) marker++;
+        k=match_list-->marker;
 
-	    if ((match_scores-->marker == punt_max) || (chk_class == true)) {
-		ii++;
-		if (match_classes-->marker > 0) print (the) k; else print (a) k;
+        if ((match_scores-->marker == punt_max) || (chk_class == true)) {
+        ii++;
+        if (match_classes-->marker > 0) print (the) k; else print (a) k;
 
-		if (ii < num_objs - 1) print ", ";
-		if (ii == num_objs - 1) print " ", (string) conjuncion, " ";
-	    }
-	}
+        if (ii < num_objs - 1) print ", ";
+        if (ii == num_objs - 1) print " ", (string) conjuncion, " ";
+        }
+    }
 ]; 
   
 ! ==============================================================================
