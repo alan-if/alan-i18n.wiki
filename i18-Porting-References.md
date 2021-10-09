@@ -15,6 +15,7 @@ Useful links for porters and code maintainers of the libraries to other locales.
 - [Spanish References](#spanish-references)
     - [Spanish Libraries](#spanish-libraries)
         - [INFSP 6 Sources](#infsp-6-sources)
+    - [Spanish Grammar](#spanish-grammar)
 - [Italian References](#italian-references)
 - [Swedish References](#swedish-references)
     - [Swedish Inform](#swedish-inform)
@@ -81,6 +82,10 @@ We've included the [INFSP 6][WikiCAAD » INFSP] library sources (R901.21) in the
 > **WARNING** — All sources were converted from Latin-1 to UTF-8, for practical purposes, since these files are are only for studying purposes.
 > They can no longer be used with Inform, due to their new encoding.
 
+
+## Spanish Grammar
+
+- [Wikipedia » Spanish Prepositions]
 
 -------------------------------------------------------------------------------
 
@@ -156,6 +161,10 @@ We've included a selection of the library sources in the Wiki, for references pu
 [INFSPR.h]: https://raw.githubusercontent.com/wiki/alan-if/alan-i18n/INFSPR.h "View Inform 6 source (in UTF-8)"
 [Spanish.h]: https://raw.githubusercontent.com/wiki/alan-if/alan-i18n/Spanish.h "View Inform 6 source (in UTF-8)"
 [SpanishG.h]: https://raw.githubusercontent.com/wiki/alan-if/alan-i18n/SpanishG.h "View Inform 6 source (in UTF-8)"
+
+<!-- Spanish Grammar -->
+
+[Wikipedia » Spanish Prepositions]: https://en.wikipedia.org/wiki/Spanish_prepositions
 
 <!-- Italian References ------------------------------------------------------>
 
