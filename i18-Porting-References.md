@@ -85,7 +85,14 @@ We've included the [INFSP 6][WikiCAAD » INFSP] library sources (R901.21) in the
 
 ## Spanish Grammar
 
-- [Wikipedia » Spanish Prepositions]
+- **Prepositions:**
+    + [Wikipedia » Spanish Prepositions]
+    + **DE / DEL:**
+        * [How To Use the Spanish Preposition 'De']
+- **Feminine nouns with aricle 'EL':**
+    + [Spanish words that start with stressed A and HA]
+    + [Diccionario panhispánico de dudas » el]
+    + [The Enigmatic Morphology of Spanish _azúcar_ and the "New Feminine _el_"]
 
 -------------------------------------------------------------------------------
 
@@ -165,6 +172,12 @@ We've included a selection of the library sources in the Wiki, for references pu
 <!-- Spanish Grammar -->
 
 [Wikipedia » Spanish Prepositions]: https://en.wikipedia.org/wiki/Spanish_prepositions
+[How To Use the Spanish Preposition 'De']: https://www.thoughtco.com/using-the-preposition-de-3079327
+
+[Spanish words that start with stressed A and HA]: https://www.spanishschoolvalencia.com/spanish-words-that-start-with-stressed-a-and-ha/
+[Diccionario panhispánico de dudas » el]: https://www.rae.es/dpd/el
+[The Enigmatic Morphology of Spanish _azúcar_ and the "New Feminine _el_"]: https://www.degruyter.com/document/doi/10.1515/ibero-2014-0027/html
+
 
 <!-- Italian References ------------------------------------------------------>
 
