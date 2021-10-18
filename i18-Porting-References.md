@@ -17,6 +17,7 @@ Useful links for porters and code maintainers of the libraries to other locales.
         - [INFSP 6 Sources](#infsp-6-sources)
     - [Spanish Grammar](#spanish-grammar)
 - [Italian References](#italian-references)
+    - [Italian Grammar](#italian-grammar)
 - [Swedish References](#swedish-references)
     - [Swedish Inform](#swedish-inform)
 
@@ -99,6 +100,12 @@ We've included the [INFSP 6][WikiCAAD » INFSP] library sources (R901.21) in the
 # Italian References
 
 - [English versus Italian] — by Max Bianchi "torredifuoco", 2007.
+
+## Italian Grammar
+
+- **Pronouns:**
+    + [Treccani » PERSONALI, PRONOMI]
+    + [Treccani » ALLOCUTIVI, PRONOMI]
 
 
 -------------------------------------------------------------------------------
@@ -190,6 +197,12 @@ We've included a selection of the library sources in the Wiki, for references pu
 [Alan Ita » GNA]: https://github.com/tajmone/Alan3-Italian/wiki/GNA-Informese
 [Alan Ita » i18n Problems]: https://github.com/tajmone/Alan3-Italian/wiki/i18n-Problems
 [Alan Ita » Predefined Player Words]: https://github.com/tajmone/Alan3-Italian/wiki/Predefined-Player-Words
+
+<!-- Italian Grammar -->
+
+[Treccani » PERSONALI, PRONOMI]: https://treccani.it/enciclopedia/pronomi-personali_%28La-grammatica-italiana%29/
+[Treccani » ALLOCUTIVI, PRONOMI]: https://treccani.it/enciclopedia/pronomi-allocutivi_(La-grammatica-italiana)/
+
 
 <!-- Swedish References ------------------------------------------------------>
 
