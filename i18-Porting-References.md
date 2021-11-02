@@ -92,8 +92,10 @@ We've included the [INFSP 6][WikiCAAD » INFSP] library sources (R901.21) in the
         * [How To Use the Spanish Preposition 'De']
 - **Feminine nouns with aricle 'EL':**
     + [Spanish words that start with stressed A and HA]
+    + [Spanish feminine nouns with masculine articles]
     + [Diccionario panhispánico de dudas » el]
     + [The Enigmatic Morphology of Spanish _azúcar_ and the "New Feminine _el_"]
+
 
 -------------------------------------------------------------------------------
 
@@ -182,6 +184,7 @@ We've included a selection of the library sources in the Wiki, for references pu
 [How To Use the Spanish Preposition 'De']: https://www.thoughtco.com/using-the-preposition-de-3079327
 
 [Spanish words that start with stressed A and HA]: https://www.spanishschoolvalencia.com/spanish-words-that-start-with-stressed-a-and-ha/
+[Spanish feminine nouns with masculine articles]: https://holaquepasa.com/spanish-feminine-nouns-with-masculine-article/
 [Diccionario panhispánico de dudas » el]: https://www.rae.es/dpd/el
 [The Enigmatic Morphology of Spanish _azúcar_ and the "New Feminine _el_"]: https://www.degruyter.com/document/doi/10.1515/ibero-2014-0027/html
 
