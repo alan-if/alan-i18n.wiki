@@ -15,8 +15,8 @@ Since the hardcoded lists can't be edited from within an adventure or library, t
 
 - [About Predefined Player Words](#about-predefined-player-words)
     - [ALL WORDS](#all-words)
-    - [CONJUNCTION WORDS](#conjunction-words)
-    - [EXCEPT WORDS](#except-words)
+    - [AND WORDS](#and-words)
+    - [BUT WORDS](#but-words)
     - [THEM WORDS](#them-words)
     - [NOISE WORDS](#noise-words)
 - [Changing The Predefined Player Words](#changing-the-predefined-player-words)
@@ -45,11 +45,11 @@ The ALAN Manual | 2021/11/17 | Alan 3.0beta8
 The following table resumes the predefined _player words_ for the natively supported locales:
 
 
-|  locale |      ALL WORDS      | CONJUNCTION WORDS |    EXCEPT WORDS   |  THEM WORDS  |         NOISE WORDS          |
-|---------|---------------------|-------------------|-------------------|--------------|------------------------------|
-| English | `all`, `everything` | `and`, `then`     | `but`, `except`   | `them`       | `go`, `the`                  |
-| German  | `alles`             | `und`             | `ausser`          | `sie`        | `das`, `der`, `die`, `gehen` |
-| Swedish | `alla`, `allt`      | `och`             | `förutom`, `utom` | `dem`, `dom` | `de`, `den`, `det`, `gå`     |
+|  locale |      ALL WORDS      |   AND WORDS   |     BUT WORDS     |  THEM WORDS  |         NOISE WORDS          |
+|---------|---------------------|---------------|-------------------|--------------|------------------------------|
+| English | `all`, `everything` | `and`, `then` | `but`, `except`   | `them`       | `go`, `the`                  |
+| German  | `alles`             | `und`         | `ausser`          | `sie`        | `das`, `der`, `die`, `gehen` |
+| Swedish | `alla`, `allt`      | `och`         | `förutom`, `utom` | `dem`, `dom` | `de`, `den`, `det`, `gå`     |
 
 <!--
 alan-if/alan/compiler/wrd.c | 2021/11/17 | Alan 3.0beta8
@@ -58,8 +58,8 @@ alan-if/alan/compiler/wrd.c | 2021/11/17 | Alan 3.0beta8
 As you can see from the above table, there are five distinct groups (i.e. lists) of _player words_, according to their function:
 
 1. **[ALL WORDS](#all-words)**
-2. **[CONJUNCTION WORDS](#conjunction-words)**
-3. **[EXCEPT WORDS](#except-words)**
+2. **[AND WORDS](#and-words)** — aka **CONJUNCTION WORDS**
+3. **[BUT WORDS](#but-words)** — aka **EXCEPT WORDS**
 4. **[THEM WORDS](#them-words)**
 5. **[NOISE WORDS](#noise-words)**
 
@@ -82,7 +82,7 @@ When the ALAN interpreter encounters one of this terms it will try to carry out 
 This only works with verbs that support multiple parameters.
 
 
-## CONJUNCTION WORDS
+## AND WORDS
 
 These terms are used to concatenate parameters or player commands.
 
@@ -95,7 +95,7 @@ Examples:
 > &gt; take apple THEN eat it
 
 
-## EXCEPT WORDS
+## BUT WORDS
 
 > _TBD!_
 
